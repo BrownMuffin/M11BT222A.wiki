@@ -29,4 +29,4 @@ The character set is based on the [ASCII table](https://en.wikipedia.org/wiki/AS
 Most of the ASCII character from 32 to 127 are created, the ones that are not created will be empty. 
 The missing characters are: `% & . [ ] { }`. The `DEL` character is changed to a square with a cross in it.
 
-The character set can be found here: Character set
+The character set can be found here: [Character set](https://github.com/BrownMuffin/M11BT222A/wiki/Character-set)
