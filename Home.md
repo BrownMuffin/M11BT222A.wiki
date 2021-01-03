@@ -3,6 +3,6 @@ The [Futaba](http://www.futaba.co.jp/en/display/vfd/) M11BT222A is a [Vacuum Flu
 ## Table of contents
 * [Introduction](https://github.com/BrownMuffin/M11BT222A/wiki)
 * [Connections](https://github.com/BrownMuffin/M11BT222A/wiki/Connections)
-* Digits
+* [Digits](https://github.com/BrownMuffin/M11BT222A/wiki/Digits)
 * Characters
 * PT6311
