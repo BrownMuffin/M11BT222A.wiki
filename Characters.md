@@ -1,7 +1,29 @@
 The M11BT222A has 5 15-segment displays to display characters. With scrolling text it will be possible to display a text.
 
 # Functions
+Below are the different functions for controlling the 5 characters segments.
 
+## showCharacter
+This function is used to display a single character on the display.
+
+`void showCharacter(unsigned char seg, unsigned char character);`
+
+`seg` is the segment index, it ranges from 0 to 5, 0 being the left most character on the display.
+`character` is the ASCII table index number for the character your want to display. In C a `char c = 'a'` will be converted to the ASCII table index number. To display a `a` on the display you can use this code: `showCharacter(0, 'a');`
+
+## hideCharacter
+This function is used to hide a single character on the display.
+
+`void hideCharacter(unsigned char seg);`
+
+`seg` is the segment index, it ranges from 0 to 5, 0 being the left most character on the display.
+
+## showCharacterCustom
+This function is used to display a single custom character on the display.
+
+`void showCharacterCustom(unsigned char seg, unsigned int data)`
+`seg` is the segment index, it ranges from 0 to 5, 0 being the left most character on the display.
+`data` is the binary information for the 15 individual segments, read below for more information.
 
 # Explained
 Each character exists of a top and bottom part, the addresses of these displays are from left to right: `0x0C` `0x0D`, `0x09` `0x0A`, `0x06` `0x07`, `0x03` `0x04`, `0x00` `0x01`. 
