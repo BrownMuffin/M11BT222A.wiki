@@ -4,5 +4,6 @@ The [Futaba](http://www.futaba.co.jp/en/display/vfd/) M11BT222A is a [Vacuum Flu
 * [Introduction](https://github.com/BrownMuffin/M11BT222A/wiki)
 * [Connections](https://github.com/BrownMuffin/M11BT222A/wiki/Connections)
 * [Digits](https://github.com/BrownMuffin/M11BT222A/wiki/Digits)
-* Characters
-* PT6311
+* [Characters](https://github.com/BrownMuffin/M11BT222A/wiki/Characters)
+  * [Character set](https://github.com/BrownMuffin/M11BT222A/wiki/Character-set)
+* [PT6311](https://github.com/BrownMuffin/M11BT222A/wiki/PT6311)
