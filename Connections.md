@@ -1,4 +1,3 @@
-# Connections
 The display has a 8 pin PH 2.0mm connector, this is the pinout:
 
 1. +5V
