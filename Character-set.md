@@ -67,32 +67,32 @@ Z | 1000 1001 0100 1000 | 0x8948
 ^ | 1000 0000 0010 1000 | 0x8028
 _ | 0000 0000 0100 0000 | 0x0040
 \` | 0000 0010 0000 0000 | 0x0200
-a | 1111 0001 0000 0111 | 0xF107
-b | 1101 0101 0101 0010 | 0xD552
-c | 0010 0001 0100 0100 | 0x2144
-d | 1001 0101 0101 0010 | 0x9552
-e | 1010 0001 0100 0101 | 0xA145
-f | 1010 0001 0000 0101 | 0xA105
-g | 1110 0001 0100 0110 | 0xE146
-h | 1111 0000 0000 0111 | 0xF007
-i | 1000 0101 0101 0000 | 0x8550
-j | 0001 0000 0100 0110 | 0x1046
-k | 1010 1000 0010 0101 | 0xA825
-l | 0010 0000 0100 0100 | 0x2044
-m | 1011 1010 0000 0110 | 0xBA06
-n | 1011 0010 0010 0110 | 0xB226
-o | 0011 0001 0100 0110 | 0x3146
-p | 1111 0001 0000 0101 | 0xF105
-q | 0011 0001 0110 0110 | 0x3166
-r | 1111 0001 0010 0101 | 0xF125
-s | 1110 0001 0100 0011 | 0xE143
-t | 1000 0101 0001 0000 | 0x8510
-u | 0011 0000 0100 0110 | 0x3046
-v | 1010 1000 0000 1100 | 0xA80C
-w | 1011 0000 0010 1110 | 0xB02E
-x | 1000 1010 0010 1000 | 0x8A28
-y | 1111 0000 0100 0011 | 0xF043
-z | 1000 1001 0100 1000 | 0x8948
+a | 1111 0001 0000 0111 | 0xF107 | Same as the uppercase
+b | 1101 0101 0101 0010 | 0xD552 | Same as the uppercase
+c | 0010 0001 0100 0100 | 0x2144 | Same as the uppercase
+d | 1001 0101 0101 0010 | 0x9552 | Same as the uppercase
+e | 1010 0001 0100 0101 | 0xA145 | Same as the uppercase
+f | 1010 0001 0000 0101 | 0xA105 | Same as the uppercase
+g | 1110 0001 0100 0110 | 0xE146 | Same as the uppercase
+h | 1111 0000 0000 0111 | 0xF007 | Same as the uppercase
+i | 1000 0101 0101 0000 | 0x8550 | Same as the uppercase
+j | 0001 0000 0100 0110 | 0x1046 | Same as the uppercase
+k | 1010 1000 0010 0101 | 0xA825 | Same as the uppercase
+l | 0010 0000 0100 0100 | 0x2044 | Same as the uppercase
+m | 1011 1010 0000 0110 | 0xBA06 | Same as the uppercase
+n | 1011 0010 0010 0110 | 0xB226 | Same as the uppercase
+o | 0011 0001 0100 0110 | 0x3146 | Same as the uppercase
+p | 1111 0001 0000 0101 | 0xF105 | Same as the uppercase
+q | 0011 0001 0110 0110 | 0x3166 | Same as the uppercase
+r | 1111 0001 0010 0101 | 0xF125 | Same as the uppercase
+s | 1110 0001 0100 0011 | 0xE143 | Same as the uppercase
+t | 1000 0101 0001 0000 | 0x8510 | Same as the uppercase
+u | 0011 0000 0100 0110 | 0x3046 | Same as the uppercase
+v | 1010 1000 0000 1100 | 0xA80C | Same as the uppercase
+w | 1011 0000 0010 1110 | 0xB02E | Same as the uppercase
+x | 1000 1010 0010 1000 | 0x8A28 | Same as the uppercase
+y | 1111 0000 0100 0011 | 0xF043 | Same as the uppercase
+z | 1000 1001 0100 1000 | 0x8948 | Same as the uppercase
 { |  |  | Not created
 \| | 1000 0100 0001 0000 | 0x8410
 } |  |  | Not created
